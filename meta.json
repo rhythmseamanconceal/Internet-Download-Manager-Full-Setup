@@ -1,0 +1,26 @@
+{
+  "repo": "internet-download-manager-full-setup",
+  "product": "Internet Download Manager Full",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "20-tier-1-1-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "internet-download-manager",
+    "internet-download-manager-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "download-tools",
+    "media-capture",
+    "video-downloader"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Internet Download Manager Full Windows Setup",
+  "preview_image": "banner.png",
+  "product_key": "internet-download-manager"
+}
